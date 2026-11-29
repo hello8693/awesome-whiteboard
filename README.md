@@ -54,3 +54,7 @@ https://github.com/ChangSakura/Ink-Canvas
 更新状态：几年没更了
 
 https://github.com/clansty/ClassTools
+
+### Whiteboard AI Tutor
+
+[项目源码](https://github.com/molly554/whiteboard-ai-tutor) · MIT。开源 AI 白板课程回放与结构化绘图参考实现，含模型对比评测；生成新课程需自备模型 API Key，并非通用协作白板或托管教学服务。
